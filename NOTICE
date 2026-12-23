@@ -1,0 +1,6 @@
+slides2game
+Copyright 2026 小萌Annie
+
+Licensed under the Apache License, Version 2.0, except:
+- example/slides/ is licensed under CC BY-NC 4.0 (see the LICENSE file in that folder).
+- The Lilita One font embedded in the game file in example/game/ is licensed under the SIL Open Font License 1.1 (see example/game/LICENSE-FONT.txt).
