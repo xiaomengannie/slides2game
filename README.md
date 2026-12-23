@@ -12,9 +12,9 @@
 
 - **课件：** [`example/slides`](example/slides/)
 - **讲解视频（生成游戏时不需要）：**
-    - 第一讲 [均方误差 MSE](https://www.bilibili.com/zh-Hans/video/BV1wi4y157Tt)
-    - 第二讲 [k-means (一): 是什么](https://www.bilibili.com/zh-Hans/video/BV1k7sB6rErw)
-    - 第三讲 [k-means (二): 算法](https://www.bilibili.com/zh-Hans/video/BV1tKy8zdEaa)
+    - 第一讲 [均方误差 MSE](https://www.bilibili.com/video/BV1wi4y157Tt)
+    - 第二讲 [k-means (一): 是什么](https://www.bilibili.com/video/BV1k7sB6rErw)
+    - 第三讲 [k-means (二): 算法](https://www.bilibili.com/video/BV1tKy8zdEaa)
 - **生成的游戏：** [`example/game/index.html`](example/game/index.html)
 - **提示词：** [`prompt.md`](prompt.md)
 
@@ -37,7 +37,7 @@
 Copyright 2026 小萌Annie
 
 - **游戏、提示词和其他内容：** [Apache 2.0](LICENSE)。可以使用、修改和商用，请保留版权声明和 [NOTICE](NOTICE)。
-- **课件：** [CC BY-NC 4.0](example/slides/LICENSE)。可以使用、分享和修改，请注明出处[小萌Annie](https://space.bilibili.com/zh-Hans/470913968)，不得用于商业用途。
+- **课件：** [CC BY-NC 4.0](example/slides/LICENSE)。可以使用、分享和修改，请注明出处[小萌Annie](https://space.bilibili.com/470913968)，不得用于商业用途。
 - **字体 Lilita One：** [SIL OFL 1.1](example/game/LICENSE-FONT.txt)，已嵌在游戏文件里。
 
 另：提示词里让 AI 参考了开源项目 [Game-Anything](https://github.com/HKUDS/Game-Anything)（MIT 许可）的设计思路。
